@@ -6,6 +6,12 @@ Record your screen, live floating Picture-in-Picture facecam, internal system/ap
 
 **Practical guide** · [Test separate microphone and game audio before a long take](VOICE_AND_GAME_TEST.md)
 
+<!-- detail-guides:start -->
+## Short guides to one feature each
+
+- [Fit or Fill: why is my video background cropped or showing empty bars?](guides/fit-fill.md)
+<!-- detail-guides:end -->
+
 ## Official Web Portals, Free Browser Tools & Flagship Guides
 
 | Resource | Canonical Link |

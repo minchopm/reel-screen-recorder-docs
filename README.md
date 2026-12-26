@@ -4,6 +4,8 @@ Record your screen, live floating Picture-in-Picture facecam, internal system/ap
 
 [Official Portal (`reel-studio`)](https://reel-studio.arte-soft.com/) · [App Store (`id6758941990`)](https://apps.apple.com/us/app/reel-screen-recorder-face-cam/id6758941990) · [196 Technical Guides (`/articles/`)](https://reel-studio.arte-soft.com/articles/) · [12 Free Browser Tools (`/tools/`)](https://reel-studio.arte-soft.com/tools/) · [140 Recorder Comparisons (`/compare/`)](https://reel-studio.arte-soft.com/compare/) · [Product Hunt](https://www.producthunt.com/products/reel-screen-recorder) · [LLM Full Index (`llms-full.txt`)](https://reel-studio.arte-soft.com/llms-full.txt) · [Arte Soft Ecosystem](https://minchopm.github.io/arte-soft-ecosystem/)
 
+**Practical guide** · [Test separate microphone and game audio before a long take](VOICE_AND_GAME_TEST.md)
+
 ## Official Web Portals, Free Browser Tools & Flagship Guides
 
 | Resource | Canonical Link |

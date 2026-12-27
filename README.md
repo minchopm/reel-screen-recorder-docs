@@ -9,7 +9,9 @@ Record your screen, live floating Picture-in-Picture facecam, internal system/ap
 <!-- detail-guides:start -->
 ## Short guides to one feature each
 
+- [Can I start a face cam screen recording from Control Center on iPhone?](guides/control-center.md)
 - [Fit or Fill: why is my video background cropped or showing empty bars?](guides/fit-fill.md)
+- [Floating or pop-out camera on Mac: which one should I use for a screen recording?](guides/mac-camera-window.md)
 <!-- detail-guides:end -->
 
 ## Official Web Portals, Free Browser Tools & Flagship Guides

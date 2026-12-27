@@ -1,6 +1,6 @@
 # Fit or Fill: why is my video background cropped or showing empty bars?
 
-*By Arte Soft, the maker of Reel. The buttons below are from Reel 1.3.11 for iPhone, iPad and Mac.*
+*By Arte Soft, the maker of Reel. The steps are for Reel on iPhone, iPad and Mac.*
 
 **Fill** covers the whole frame and cuts off whatever does not fit. **Fit** shows the whole picture and leaves empty space when its shape differs from the video. Neither one stretches the image.
 
